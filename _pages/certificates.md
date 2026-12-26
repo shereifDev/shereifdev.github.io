@@ -108,19 +108,3 @@ nav_order: 4
         </div>
     </div>
 </div>
-
-<div class="row mt-2">
-    <div class="col-sm-6 mt-3 mt-md-0 mb-4">
-        <div class="card hoverable h-100 z-depth-1">
-            {% include figure.liquid loading="eager" path="assets/img/cert_test_final.png" class="card-img-top" alt="TEST ONLY" %}
-            <div class="card-body d-flex flex-column">
-                <h4 class="card-title">TEST ENTRY - remove me</h4>
-                <h6 class="card-subtitle mb-2 text-muted">Temporary test</h6>
-                <p class="card-text">Temporary rendering test. Not a real certificate.</p>
-                <a href="https://github.com/shereifDev/shereifdev.github.io" target="_blank" rel="noopener noreferrer" class="btn btn-sm mt-auto" style="background-color: var(--global-theme-color); color: white;">
-                    <i class="fa-solid fa-arrow-up-right-from-square"></i> TEST ENTRY - remove me
-                </a>
-            </div>
-        </div>
-    </div>
-</div>
